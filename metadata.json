@@ -1,0 +1,6 @@
+{
+  "name": "Chinh Phục Kì Thi Cuối Kì 1 - Toán 10 (KNTT)",
+  "description": "Trò chơi ôn tập thi Cuối kì 1 môn Toán 10 (bộ sách Kết nối tri thức với cuộc sống) gồm 3 màn hình tách biệt chuẩn điện thoại, 50 câu hỏi đa dạng 3 dạng thức và giải thích chi tiết từng lỗi sai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
